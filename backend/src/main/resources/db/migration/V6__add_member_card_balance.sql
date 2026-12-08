@@ -1,0 +1,2 @@
+ALTER TABLE member_card
+    ADD COLUMN balance DECIMAL(10,2) NOT NULL DEFAULT 0.00 AFTER status;

@@ -1,0 +1,50 @@
+# ---- Java / Maven ----
+target/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# ---- Node / Vite ----
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- 本地配置与环境变量 ----
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+*.pem
+*.key
+
+# ---- 运行时产物 ----
+logs/
+*.log
+ui-test-artifacts/
+test-results/
+playwright-report/
+
+# ---- IDE / OS ----
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.svn/
+.DS_Store
+Thumbs.db
+desktop.ini
