@@ -48,7 +48,6 @@ flowchart LR
 
     A -- Axios / JSON --> B
     B --> C --> D --> E --> G
-    D --> H
     F -. 启动时校验表结构 .-> G
 ```
 
@@ -67,6 +66,7 @@ com.gym.management
     ├── booking/     # 预约与签到
     ├── feedback/    # 课后评价
     ├── dashboard/   # 经营看板聚合查询
+    ├── user/        # 系统用户与账号
     └── system/      # 健康检查
 ```
 
